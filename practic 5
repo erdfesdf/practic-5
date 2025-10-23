@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+int main() {
+	setlocale(0, ""),
+		cout << "Введите первое число";
+	float number1;
+	cin >> number1;
+
+	cout << "Введите второе число";
+	float number2;
+	cin >> number2;
+
+	cout << "Введите операцию +,-,* или /";
+	char operation;
+	cin >> operation;
+
+	if (operation == '+') {
+		cout << number1 << "+" << number2 << "=" << number1 + number2;
+	}
+	if (operation == '-') {
+		cout << number1 << "-" << number2 << "=" << number1 - number2;
+	}
+	if (operation == '*') {
+		cout << number1 << '*' << number2 << "=" << number1 * number2;
+
+		if (operation == '/') {
+			cout << number1 << "/" << number2 << "=" << number1 / number2;
+		}
+
+		int _; cin >> _;
+		return 0;
+	}	
